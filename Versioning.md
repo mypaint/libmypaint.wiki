@@ -1,5 +1,3 @@
-## Versioning libmypaint
-
 Libmypaint uses [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html), with zero or more prereleases between subsequent releases. The development cycle between releases looks like:
 
 | **Version** | **Release Tarball** | **Pkg-config version¹** | **Release Tag** | **Purpose** 
