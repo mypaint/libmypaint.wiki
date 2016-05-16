@@ -1,1 +1,1 @@
-Welcome to the libmypaint wiki!
+* [[Draft versioning strategy|Versioning]]
