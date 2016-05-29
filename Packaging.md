@@ -1,4 +1,4 @@
-There are binaries and source builds of libMyPaint available for various systems.
+There are binaries and source builds of libmypaint available for various systems.
 
 * [Debian and derivatives, from git](https://github.com/mypaint/libmypaint.deb)
 * [Ubuntu and derivatives, binary PPA](https://launchpad.net/~achadwick/+archive/ubuntu/mypaint-testing)
