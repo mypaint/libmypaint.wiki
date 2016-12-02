@@ -19,7 +19,7 @@ The "alpha" denotes the active development cycle. We do not make tarball release
 
 #### Beta testing
 
-During the beta development cycle, new features will be put on hold and translated strings will be frozen. We may make prerelease tags and taballs available on github during this phase.
+During the beta development cycle, new features will be put on hold and translated strings will be frozen. We may make prerelease tags and tarballs available on github during this phase.
 
 #### Stable release
 
