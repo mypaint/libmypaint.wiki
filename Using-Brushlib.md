@@ -5,7 +5,7 @@ The **MyPaint Brush Library** is independent from the rest of MyPaint and can be
 - dependencies: glib (for random numbers *(Not any more in git!)* as well as some utility functions, macros, and types e.g. gboolean *(Only the version in git!)*)
 
 The library is currently used by MyPaint, [Pixelmator](http://www.pixelmator.com/), [PostworkShop](http://log2.ch/misc/PostworkShop.jpg), [GIMP](https://www.gimp.org/), and [Krita](http://www.krita.org) (disabled by default). It also seems to be used by [MyBrushes](http://itunes.apple.com/us/app/mybrushes/id448080369?mt=8).
-There is a [javascript port](https://github.com/yapcheahshen/brushlib.js) ([online demo](http://www.ksana.tw/mypaint/)) written by Yap Cheah Shen.
+There is a [javascript port](https://github.com/yapcheahshen/brushlib.js) ([online demo](https://brushlib-js-master-2.vercel.app/)) written by Yap Cheah Shen.
 
 ## Using Brushlib
 
